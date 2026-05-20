@@ -1,0 +1,6 @@
+{
+  "name": "Executive AI",
+  "description": "Assistant proactif pour cadre / entrepreneur: alertes, gestion du temps, agent AI contextuel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
